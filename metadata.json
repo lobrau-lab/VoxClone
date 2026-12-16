@@ -1,0 +1,10 @@
+{
+  "name": "VoxClone Pro",
+  "description": "Professional-grade local voice cloning, Ace-Step Studio model fusion, and singing synthesis studio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
